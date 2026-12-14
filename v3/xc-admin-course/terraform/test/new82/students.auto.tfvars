@@ -1,7 +1,3 @@
-AWS_ACCESS_KEY_ID = ""
-AWS_SECRET_ACCESS_KEY = ""
-AWS_SESSION_TOKEN = ""
-
 aws_region        = "us-east-1"
 instance_type     = "m5.2xlarge"
 volume_size       = 80
@@ -14,4 +10,8 @@ slo_subnet_id = "subnet-053720a4489ba6299"
 sli_subnet_id = "subnet-0b4128fa0fb4c0277"
 
 # Set of students to deploy CE instances for
-students = ["student213"]
+students = ["student214"]
+
+AWS_ACCESS_KEY_ID=""
+AWS_SECRET_ACCESS_KEY=""
+AWS_SESSION_TOKEN=""
