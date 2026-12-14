@@ -4,5 +4,5 @@
 
 import {
   to = aws_vpc_peering_connection.my_pc
-  id = "pcx-072054bde1a99ec52"
+  id = "update for env 1 pcx-072054bde1a99ec52"
 }
